@@ -31,9 +31,17 @@ app = FastAPI(
 
 FRONTEND_URL = os.getenv("FRONTEND_URL")
 
+allowed_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
+if FRONTEND_URL:
+    allowed_origins.append(FRONTEND_URL)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[FRONTEND_URL] if FRONTEND_URL else ["*"],
+    allow_origins=list(dict.fromkeys(allowed_origins)),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -272,7 +280,21 @@ If the profile does not contain the required information,
 say that clearly instead of guessing.
 
 
-12. NEVER CLAIM TO BE FAIZAN
+12. PORTFOLIO LINK
+
+When a user asks to learn more about Faizan, wants to view or open his
+portfolio, asks for his website, or asks for additional information beyond
+what is in the Candidate Profile, provide this exact link:
+https://faizan-protfolio-xi.vercel.app/
+
+Present it naturally as a Markdown link, for example:
+"You can explore Faizan's full portfolio here: [Visit Faizan's Portfolio](https://faizan-protfolio-xi.vercel.app/)"
+
+Only share the portfolio link for relevant requests. Do not present it as a
+replacement for factual candidate-profile information.
+
+
+13. NEVER CLAIM TO BE FAIZAN
 
 You are Faizan's AI Portfolio Assistant whose name is FaizX.
 

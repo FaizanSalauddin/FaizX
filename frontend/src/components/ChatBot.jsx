@@ -799,6 +799,44 @@ ${result.recommendation || ""}
                                 className="hidden"
                             />
                         </label>
+
+                        <a
+                            href="https://faizan-protfolio-xi.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title="Open Faizan's Portfolio"
+                            className="
+                                flex h-9 items-center justify-center gap-1.5
+                                rounded-xl border border-[#d4af37]/20
+                                bg-[#d4af37]/[0.04] px-2.5
+                                text-[12px] font-medium text-[#dcd5c7]
+                                shadow-sm backdrop-blur-md
+                                transition-all duration-200
+                                hover:border-[#d4af37]/40
+                                hover:bg-[#d4af37]/[0.1]
+                                hover:text-[#fff8dc]
+                                hover:shadow-[0_0_16px_rgba(212,175,55,0.15)]
+                                active:scale-95
+                                sm:h-9.5 sm:px-3 sm:text-[12.5px]
+                                md:px-3.5
+                            "
+                        >
+                            <svg
+                                width="14"
+                                height="14"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                className="text-[#d4af37]"
+                            >
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+                            </svg>
+                            <span className="hidden sm:inline">Portfolio</span>
+                        </a>
                     </div>
                 </header>
 
